@@ -1,0 +1,36 @@
+{
+  "name": "@gengbingbing/alephant-skill",
+  "version": "1.0.1",
+  "description": "Install Alephant FinOps Cursor Agent Skill to project or user level",
+  "type": "module",
+  "bin": {
+    "alephant-skill": "install.mjs",
+    "alephant": "cli.mjs"
+  },
+  "scripts": {
+    "publish": "npm publish --access public",
+    "sync:alephant-skill": "node alephant-skill/sync-to-skills.mjs"
+  },
+  "files": [
+    "install.mjs",
+    "cli.mjs",
+    "lib",
+    ".cursor-plugin",
+    "skills"
+  ],
+  "keywords": [
+    "cursor",
+    "skill",
+    "alephant",
+    "finops",
+    "mcp"
+  ],
+  "license": "ISC",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlephantAI/AlephantAI-20260305"
+  }
+}

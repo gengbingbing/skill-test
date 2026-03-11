@@ -1,0 +1,7 @@
+{
+  "name": "alephant-finops",
+  "description": "Alephant FinOps: budget, cost, policy, audit reports, virtual keys. Uses Alephant MCP; suggests Cockpit for charts.",
+  "version": "1.0.0",
+  "keywords": ["alephant", "finops", "mcp", "cursor", "skill"],
+  "skills": "skills"
+}
